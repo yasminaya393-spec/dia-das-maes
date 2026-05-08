@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wireframe Semântico</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+    <div class="page-wrap">
+    <header>
+        <div class="logo"><img src="lotussss.png" width="90" height="90" alt="Logo floral"></div>
+        <nav class="primary-nav">
+            <button type="button">Perfeitas</button>
+            <button type="button">Maravilhosas</button>
+            <button type="button">Incríveis</button>
+            <button type="button">Magníficas</button>
+        </nav>
+        <div class="search">
+            <label for="search-input">Buscar</label>
+            <input id="search-input" type="text" placeholder="Procure uma palavra">
+            <button id="search-button" type="button">Buscar</button>
+            <button id="theme-toggle" type="button">Modo escuro</button>
+        </div>
+    </header>
+
+    <div class="container">
+        <nav class="secondary-nav">
+            <div>As</div>
+            <div>Melhores</div>
+            <div>Mulheres</div>
+            <div>Do</div>
+            <div>Mundo</div>
+            <img class="gallery-img" src="mae.PNG" alt="Mãe sorrindo">
+            <img class="gallery-img" src="vo.PNG" width="180" height="190" alt="Avó feliz">
+            <img class="gallery-img" src="mae2.PNG" alt="Mãe cuidando">
+            <img class="gallery-img" src="mae3.PNG" alt="Mãe abraçando">
+            <img class="gallery-img" src="IMG_2671.PNG" alt="Foto de família">
+            <img class="gallery-img" src="IMG_2676.PNG" alt="Foto comemorativa">
+            <img class="gallery-img" src="IMG_2675.PNG" alt="Momento especial">
+        </nav>
+
+        
+        <main>
+            <article>
+                <h1 style="color: purple;">Feliz dia das Mães Mãe</h1>
+                <!-- Gerar Lorem ipsun lorem50 -> gera 50 palavras -->
+                <p>Queria desejar um Feliz dia das Mães para minha mãe, a mulher mais incrível do mundo! 
+                    Obrigada por ser a melhor mãe que eu poderia ter, por sempre estar presente em todos os momentos da minha vida, 
+                    por me apoiar, me ensinar e me amar incondicionalmente. Você é minha inspiração e meu exemplo de força e coragem. 
+                    Eu te amo muito, mãe!
+                    Obrigada por sempre me ajudar quando eu já não via mais saída, por me dar conselhos sábios, por me proteger e por ser minha melhor amiga.
+                    Você é a melhor mãe do mundo e eu sou muito grata por ter você na minha vida.
+                    Nunca serei capaz de retribuir todo o amor e cuidado que você me deu, mas farei de tudo para te fazer feliz e orgulhosa de mim.
+                    Obrigada por tudo, mãe, eu te amo demais!
+                </p>
+                
+                <h1 style="color: purple;">Feliz dia das Mães Ba</h1>
+                <p>Feliz dia das Mães para minha avó, obrigada por sempre me ajudar com meus compromissos
+                    me levar em todos os lugares, ir em todas as minhas reuniões, comprar tudo que eu precisava,
+                    fazer comidas gostosas e ser uma segunda mãe para mim. Nunca serei capaz de agradecer o suficiente por tudo que você fez por mim, 
+                    mas saiba que eu te amo muito e sou muito grata por ter você na minha vida.
+                    Quero sua companhia por muitos anos, para que possamos criar mais memórias juntas e compartilhar momentos especiais.
+                    
+                </p>
+                <div class="video-box">
+                    <iframe width="100%" height="360" src="https://www.youtube.com/embed/qWV9f1yGYJk?si=1CTZMHdYsln0BPvF" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+            </article>
+        </main>
+
+        <aside>
+            <section>
+                <h3 style="color: purple;">Mulheres</h3>
+                <ul>
+                    <li>Empoderadas</li>
+                    <li>Lindas</li>
+                    <li>Inteligentes</li>
+                </ul>
+            </section>
+            <section>
+                <h3 style="color: purple;">Mensagem Aleatória</h3>
+                <p id="quote-text">Clique no botão para ver uma mensagem especial.</p>
+                <button id="quote-button" type="button">Gerar mensagem</button>
+            </section>
+
+            <section>
+                <h3 style="color: purple;">Obrigada</h3>
+                <article class="Obrigada">
+                    <strong>Por:</strong>
+                    <p>Por serem tão especiais para mim</p>
+                </article>
+                <article class="related-article">
+                    <strong>Por:</strong>
+                    <p>Fazer meus dias ficarem mais iluminados</p>
+                </article>
+            </section>
+            <img class="gallery-img" src="IMG_2672.PNG" alt="Foto de lembrança">
+            <img class="gallery-img" src="IMG_2673.PNG" alt="Foto de lembrança">
+            <img class="gallery-img" src="IMG_2674.PNG" alt="Foto de lembrança">
+            <img class="gallery-img" src="IMG_2677.PNG" alt="Foto de lembrança">
+        </aside>
+        </div>
+
+    <footer>
+        <span>Nesse dia 10 de maio de 2026, celebramos o Dia das Mães. 
+            <br>
+            Obrigada a todas as mulheres da minha vida, amo todas vocês! 
+        </span>
+        
+    </footer>
+    </div>
+
+    <div class="modal" id="image-modal" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Fechar">×</button>
+            <img src="" alt="Imagem ampliada">
+            <p class="modal-caption"></p>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+</body>
+</html>
